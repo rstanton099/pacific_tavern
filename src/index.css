@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-pacific-ink antialiased bg-pacific-sand;
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-heading {
+    @apply font-display text-3xl md:text-4xl font-semibold text-pacific-ocean tracking-tight;
+  }
+
+  .section-label {
+    @apply font-sans text-xs font-semibold uppercase tracking-[0.25em] text-pacific-teal;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-pacific-fire text-white font-semibold tracking-wide uppercase text-sm transition-all duration-300 hover:bg-pacific-coral hover:shadow-lg;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 border-2 border-pacific-ocean text-pacific-ocean font-semibold tracking-wide uppercase text-sm transition-all duration-300 hover:bg-pacific-ocean hover:text-white;
+  }
+
+  .btn-outline-light {
+    @apply inline-flex items-center justify-center px-6 py-3 border border-white/50 text-white bg-white/5 backdrop-blur-sm font-display text-base tracking-wide transition-all duration-300 hover:bg-pacific-fire hover:border-pacific-fire;
+  }
+
+  .divider-dot {
+    @apply flex items-center justify-center gap-3 my-6 text-pacific-teal;
+  }
+
+  .divider-dot::before,
+  .divider-dot::after {
+    content: '';
+    @apply flex-1 h-px bg-pacific-teal/30 max-w-[4rem];
+  }
+}
